@@ -5,6 +5,6 @@ public class Motorcycle extends Vehicle{
 
     @Override
     public void startEngine() {
-        System.out.println("Starting a Motorcycle");
+        System.out.println("Starting a Motorcycle\n");
     }
 }

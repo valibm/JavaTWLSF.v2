@@ -25,7 +25,7 @@ public abstract class Vehicle {
 
     public void displayInfo() {
         System.out.println("Brand: " + brand);
-        System.out.println("Model: " + model);
+        System.out.println("Model: " + model + "\n");
     }
 
     public abstract void startEngine();

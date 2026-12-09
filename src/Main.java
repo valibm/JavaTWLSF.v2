@@ -66,6 +66,15 @@ public class Main {
         creditCardPayment.pay();
         cashPayment.pay();
         payPalPayment.pay();
+
+        Vehicle car = new Car("Mercedes", "GLS");
+        Vehicle motorcycle = new Motorcycle("Yamaha", "YZF");
+        Vehicle electricCar = new ElectricCar("Tesla", "Model S");
+
+        System.out.println("---Exercise8---");
+        Garage.serviceVehicle(car);
+        Garage.serviceVehicle(motorcycle);
+        Garage.serviceVehicle(electricCar);
     }
 
     public static void displayStudentBehavior (Student student) {

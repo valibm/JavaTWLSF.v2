@@ -5,6 +5,6 @@ public class ElectricCar extends Vehicle {
 
     @Override
     public void startEngine() {
-        System.out.println("Starting an electric car");
+        System.out.println("Starting an electric car\n");
     }
 }

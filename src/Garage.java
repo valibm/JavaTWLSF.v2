@@ -4,6 +4,6 @@ public class Garage {
         vehicle.startEngine();
 
         System.out.println(vehicle.getBrand() + vehicle.getModel()
-        + " is under repair.");
+        + " is under repair.\n");
     }
 }
