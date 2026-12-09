@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        BankAccount valisAccount = new  BankAccount("Vali Mustafayev", 999);
-        BankAccount alisAccount = new  BankAccount("Ali Aliyev", 469);
+        BankAccount valisAccount = new  BankAccount("Arno Dorian", 999);
+        BankAccount alisAccount = new  BankAccount("Edward Kenway", 469);
 
         System.out.println("---Exercise1---");
         System.out.println("Balance before deposit:");
@@ -49,7 +49,14 @@ public class Main {
         displayShapeBehaviour(rectangle);
         displayShapeBehaviour(triangle);
 
+        Employee manager = new Manager("Johnathan", 3700);
+        Employee developer = new Developer("Lucy", 2900);
+        Employee designer = new Designer("Edmund", 2500);
 
+        System.out.println("---Exercise6---");
+        displayEmployeeBehaviour(manager);
+        displayEmployeeBehaviour(developer);
+        displayEmployeeBehaviour(designer);
     }
 
     public static void displayStudentBehavior (Student student) {
@@ -80,5 +87,10 @@ public class Main {
 
     public static void displayShapeBehaviour(Shape shape) {
         System.out.println("The size of the area of this object is: " + shape.calculateArea() + "\n");
+    }
+
+    public static void displayEmployeeBehaviour(Employee employee) {
+        employee.displayInfo();
+        employee.calculateBonus();
     }
 }
