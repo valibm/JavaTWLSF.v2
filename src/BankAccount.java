@@ -30,6 +30,6 @@ public class BankAccount {
     }
 
     public void displayBalance () {
-        System.out.println("Balance: " + this.balance);
+        System.out.println(this.owner + "'s Balance: " + this.balance + "\n");
     }
 }
