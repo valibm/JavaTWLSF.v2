@@ -15,8 +15,21 @@ public class Main {
         System.out.println("Balance after withdrawal:");
         alisAccount.displayBalance();
 
-        Student vali = new Student("Vali", (byte) 21, -3);
+        Student vali = new Student("Vali", (byte) 21, 100);
+        Student ali = new Student("Ali", (byte) 20, 89);
+        Student bob = new Student("Bob", (byte) 22, 90);
 
+        System.out.println("---Exercise2---");
+        displayStudentBehavior(vali);
+        System.out.println();
+        displayStudentBehavior(ali);
+        System.out.println();
+        displayStudentBehavior(bob);
+    }
 
+    public static void displayStudentBehavior (Student student) {
+        student.study();
+        student.introduce();
+        student.displayGrade();
     }
 }
