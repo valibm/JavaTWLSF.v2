@@ -57,6 +57,15 @@ public class Main {
         displayEmployeeBehaviour(manager);
         displayEmployeeBehaviour(developer);
         displayEmployeeBehaviour(designer);
+
+        Payment creditCardPayment = new CreditCardPayment();
+        Payment cashPayment = new CashPayment();
+        Payment payPalPayment = new PayPalPayment();
+
+        System.out.println("---Exercise7---");
+        creditCardPayment.pay();
+        cashPayment.pay();
+        payPalPayment.pay();
     }
 
     public static void displayStudentBehavior (Student student) {
