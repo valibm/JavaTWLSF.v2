@@ -40,6 +40,16 @@ public class Main {
         displayPersonBehaviour(teacher);
         displayPersonBehaviour(student);
 
+        Shape circle = new Circle(8);
+        Shape rectangle = new Rectangle(5, 4);
+        Shape triangle = new Triangle(7,6);
+
+        System.out.println("---Exercise5---");
+        displayShapeBehaviour(circle);
+        displayShapeBehaviour(rectangle);
+        displayShapeBehaviour(triangle);
+
+
     }
 
     public static void displayStudentBehavior (Student student) {
@@ -66,5 +76,9 @@ public class Main {
         teacher.introduce();
         teacher.teach();
         System.out.println();
+    }
+
+    public static void displayShapeBehaviour(Shape shape) {
+        System.out.println("The size of the area of this object is: " + shape.calculateArea() + "\n");
     }
 }
