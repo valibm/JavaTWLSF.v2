@@ -12,4 +12,16 @@ public class Student {
             System.out.println("Invalid grade.");
         }
     }
+
+    public void study() {
+        System.out.println(this.name + " is studying." );
+    }
+
+    public void introduce() {
+        System.out.println(this.name + " is " + this.age + " years old.");
+    }
+
+    public void displayGrade () {
+        System.out.println(this.name + "'s grade is " + this.grade);
+    }
 }
