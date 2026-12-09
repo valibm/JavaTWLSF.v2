@@ -5,8 +5,7 @@ public class Developer extends Employee{
 
     @Override
     public void calculateBonus() {
-        double salary = this.getSalary();
         System.out.println(super.getName() + " this developer's bonus for current month is: "
-        + (salary + salary * 0.2) + "$\n");
+        + (super.getSalary() * 0.2) + "$\n");
     }
 }
