@@ -27,10 +27,19 @@ public class Main {
         Cat mestan = new Cat("Mestan");
         Dog rex = new Dog("Rex");
         Bird tony = new Bird("Tony");
+
         System.out.println("---Exercise3---");
         displayAnimalBehavior(mestan);
         displayAnimalBehavior(rex);
         displayAnimalBehavior(tony);
+
+        Teacher teacher = new Teacher("Vali", (byte) 35, "Physics");
+        Student2 student = new Student2("Ali", (byte) 21, 1);
+
+        System.out.println("---Exercise4---");
+        displayPersonBehaviour(teacher);
+        displayPersonBehaviour(student);
+
     }
 
     public static void displayStudentBehavior (Student student) {
@@ -44,6 +53,18 @@ public class Main {
         animal.makeSound();
         animal.eat();
         animal.sleep();
+        System.out.println();
+    }
+
+    public static void displayPersonBehaviour(Student2 student) {
+        student.introduce();
+        student.study();
+        System.out.println();
+    }
+
+    public static void displayPersonBehaviour(Teacher teacher) {
+        teacher.introduce();
+        teacher.teach();
         System.out.println();
     }
 }
