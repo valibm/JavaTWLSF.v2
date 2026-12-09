@@ -21,15 +21,29 @@ public class Main {
 
         System.out.println("---Exercise2---");
         displayStudentBehavior(vali);
-        System.out.println();
         displayStudentBehavior(ali);
-        System.out.println();
         displayStudentBehavior(bob);
+
+        Cat mestan = new Cat("Mestan");
+        Dog rex = new Dog("Rex");
+        Bird tony = new Bird("Tony");
+        System.out.println("---Exercise3---");
+        displayAnimalBehavior(mestan);
+        displayAnimalBehavior(rex);
+        displayAnimalBehavior(tony);
     }
 
     public static void displayStudentBehavior (Student student) {
         student.study();
         student.introduce();
         student.displayGrade();
+        System.out.println();
+    }
+
+    public static void displayAnimalBehavior(Animal animal) {
+        animal.makeSound();
+        animal.eat();
+        animal.sleep();
+        System.out.println();
     }
 }
