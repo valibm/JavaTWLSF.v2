@@ -15,6 +15,8 @@ public class Main {
         System.out.println("Balance after withdrawal:");
         alisAccount.displayBalance();
 
+        Student vali = new Student("Vali", (byte) 21, -3);
+
 
     }
 }
